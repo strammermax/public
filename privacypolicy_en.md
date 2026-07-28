@@ -28,6 +28,4 @@ We do not store your location data after the requested images have been displaye
 
 ## 6. Contact
 
-If you have any questions about our privacy policy or how we handle data, please feel free to contact us at:
-
-[Insert your email address here]
+If you have any questions about our privacy policy or how we handle data, please feel free to contact us at: googleplaydeveloper@vanburik.info
