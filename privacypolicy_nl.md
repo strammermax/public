@@ -1,33 +1,42 @@
-# Privacy Policy
+# Privacybeleid
 
-**Laatst bijgewerkt:** 5 juli 2026
+**Laatst bijgewerkt:** 28 juli 2026
 
-Deze applicatie ("de App") is ontworpen om je de meest relevante weersafbeeldingen te tonen op basis van je locatie. Wij respecteren je privacy en zorgen ervoor dat je gegevens veilig worden verwerkt. Hieronder lees je precies welke gegevens we verzamelen en waarom.
+Deze applicatie ("de App") toont je actuele weersinformatie en bijpassende weersafbeeldingen op basis van je locatie, en kan een door jou gekozen of gemaakte foto gebruiken om een persoonlijke weer-achtergrond te maken. Wij vinden je privacy belangrijk. Hieronder lees je precies welke gegevens we gebruiken, waarom, en hoe lang we ze bewaren.
 
-## 1. Welke gegevens verzamelen we?
+## 1. Welke gegevens gebruiken we?
 
-* **Locatiegegevens (GPS):** Om de juiste afbeeldingen en weerinformatie voor jouw specifieke locatie te kunnen opvragen en tonen, hebben we toegang nodig tot je locatiegegevens. Dit gebeurt alleen wanneer je de App actief gebruikt.
-* **Servercommunicatie:** De App maakt verbinding met onze server om de weerdata en afbeeldingen op te halen. Hierbij wordt automatisch je IP-adres en technische protocolinformatie (zoals type apparaat en besturingssysteem) verstuurd om de netwerkverbinding tot stand te brengen.
+* **Locatiegegevens (GPS):** om de juiste weerinformatie en achtergrondafbeeldingen voor jouw omgeving te tonen, gebruiken we je locatie. Je meest recente locatie(s) worden op je eigen toestel bewaard, zodat de App ook meteen bij het opstarten het juiste weer kan tonen.
+* **Foto's die je zelf maakt of kiest:** als je een foto maakt of uit je galerij kiest om als persoonlijke weer-achtergrond te gebruiken, wordt die foto verstuurd naar onze server om verwerkt te worden. Bevat jouw foto locatiegegevens, dan gebruiken we die om de afbeelding aan de juiste plek te koppelen.
+* **Een technisch apparaat-kenmerk (voor meldingen):** om je een melding te kunnen sturen wanneer je persoonlijke achtergrond klaar is, registreren we een technisch kenmerk van je toestel (een pushmeldingstoken). Dit is niet gekoppeld aan je naam of e-mailadres.
 
-## 2. Waarom we deze gegevens gebruiken
+## 2. Waarom gebruiken we deze gegevens?
 
-* **Locatie:** Wij gebruiken je GPS-coördinaten uitsluitend om de functionaliteit van de App (het tonen van locatie-specifieke afbeeldingen) te kunnen leveren.
-* **Serververbinding:** De technische gegevens worden puur gebruikt om de content op jouw scherm te laden.
+* **Locatie:** om jou relevante, plaatsgebonden weerinformatie te tonen.
+* **Foto's:** om, op jouw verzoek, een gepersonaliseerde weer-achtergrond te maken, en om diezelfde plek in de toekomst sneller en beter te kunnen tonen — ook aan andere gebruikers die een achtergrond van dezelfde locatie opvragen.
+* **Apparaat-kenmerk:** om je te laten weten wanneer je achtergrond klaar is.
 
-## 3. Delen van gegevens
+## 3. Hoe lang bewaren we deze gegevens?
 
-Wij verkopen, verhuren of delen jouw persoonlijke gegevens of locatiegegevens **nooit** met derden. Jouw locatiegegevens worden uitsluitend kortstondig gebruikt om de afbeeldingen op te halen en worden niet permanent opgeslagen of voor analysedoeleinden gebruikt.
+* **Op je eigen toestel:** je recente locaties blijven lokaal staan totdat je ze zelf verwijdert of de App verwijdert.
+* **Op onze server:** geüploade foto's en locatiegegevens van de geüploade foto's bewaren we voor onbepaalde tijd — bewust, zodat een eenmaal gemaakte weer-achtergrond stabiel en snel beschikbaar blijft, ook voor andere gebruikers.
+* **Pushmeldingstoken:** dit vernieuwt zichzelf automatisch zodra je de App gebruikt, en wordt automatisch verwijderd zodra je toestel er niet meer op reageert (bijvoorbeeld na verwijdering van de App) of na 12 maanden zonder gebruik.
 
-## 4. Bewaartermijn
+## 4. Kunnen we een foto aan jou persoonlijk koppelen?
 
-Wij slaan jouw locatiegegevens niet op nadat de opgevraagde afbeeldingen aan je zijn getoond. De anonieme server-verbindingsgegevens worden niet langer bewaard dan noodzakelijk is voor de werking van de App.
+Nee. We houden geen gebruikersaccounts bij en koppelen geen naam, e-mailadres of ander persoonlijk identificeerbaar gegeven aan een foto of locatie. Ons systeem is bovendien zo ingericht dat het **IP-adres van jouw internetverbinding nooit wordt vastgelegd**: het wordt niet gelogd en nooit opgeslagen bij een foto of locatie. Een geüploade foto kan dus na verzending niet meer aan jouw IP-adres of internetverbinding worden gekoppeld.
 
-## 5. Jouw rechten en keuzes
+## 5. Delen van gegevens
 
-* **Locatietoegang uitschakelen:** Je kunt de locatietoegang voor deze App op elk gewenst moment intrekken via de instellingen van jouw Android-apparaat. Houd er rekening mee dat de App dan geen locatie-specifieke afbeeldingen meer kan tonen.
+Wij verkopen of verhuren jouw gegevens **nooit** aan derden. Ze worden uitsluitend gebruikt om de App te laten werken (het tonen van weer en het maken van je persoonlijke achtergrond), niet voor advertenties of profilering.
 
-## 6. Contact
+## 6. Jouw rechten en keuzes
 
-Heb je vragen over ons privacybeleid of de manier waarop we met gegevens omgaan, neem dan gerust contact op via:
+* **Locatietoegang uitschakelen:** via de instellingen van je Android-toestel. De App kan dan geen locatie-specifieke informatie meer tonen.
+* **Verwijdering van een door jou ingestuurde foto aanvragen:** neem contact met ons op via onderstaand e-mailadres.
 
-strammerm@gmail.com
+## 7. Contact
+
+Heb je vragen over dit privacybeleid of de manier waarop we met gegevens omgaan, neem dan gerust contact op via:
+
+googleplaydeveloper@vanburik.info
